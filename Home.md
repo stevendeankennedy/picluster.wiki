@@ -1,0 +1,1 @@
+skgo is a sample shell script for copying files over, running mpi, then removing those copies.
